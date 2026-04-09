@@ -1,0 +1,95 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── Custom WealthOS design tokens ─────────────────────── */
+:root {
+  --green:  #1D9E75;
+  --blue:   #185FA5;
+  --amber:  #BA7517;
+  --red:    #A32D2D;
+  --purple: #3C3489;
+}
+
+@layer components {
+  /* Cards */
+  .wos-card {
+    @apply bg-white border border-gray-200 rounded-xl p-4;
+  }
+
+  /* Metric cards */
+  .wos-metric {
+    @apply bg-gray-50 rounded-lg p-3;
+  }
+  .wos-metric-label {
+    @apply text-xs text-gray-500 mb-1;
+  }
+  .wos-metric-value {
+    @apply text-xl font-medium text-gray-900;
+  }
+
+  /* Signal badges */
+  .sig-buy        { @apply bg-green-50  text-green-800  text-xs font-medium px-2 py-0.5 rounded-full; }
+  .sig-sell       { @apply bg-red-50    text-red-800    text-xs font-medium px-2 py-0.5 rounded-full; }
+  .sig-watch      { @apply bg-amber-50  text-amber-800  text-xs font-medium px-2 py-0.5 rounded-full; }
+  .sig-neutral    { @apply bg-gray-100  text-gray-600   text-xs font-medium px-2 py-0.5 rounded-full; }
+  .sig-strong-buy { @apply bg-green-100 text-green-900  text-xs font-medium px-2 py-0.5 rounded-full; }
+
+  /* Nav */
+  .nav-link {
+    @apply flex items-center gap-2 px-3 py-2 rounded-lg text-sm font-medium
+           text-gray-600 hover:bg-gray-100 hover:text-gray-900 transition-colors;
+  }
+  .nav-link.active {
+    @apply bg-gray-900 text-white hover:bg-gray-800 hover:text-white;
+  }
+
+  /* Bar */
+  .progress-bar {
+    @apply h-1.5 rounded-full bg-gray-200 overflow-hidden;
+  }
+  .progress-bar-fill {
+    @apply h-full rounded-full transition-all duration-500;
+  }
+
+  /* Table */
+  .wos-table {
+    @apply w-full text-sm;
+  }
+  .wos-table th {
+    @apply text-left text-xs font-medium text-gray-500 uppercase tracking-wider
+           py-2 border-b border-gray-200;
+  }
+  .wos-table td {
+    @apply py-2.5 border-b border-gray-100 text-gray-700;
+  }
+  .wos-table tr:last-child td {
+    @apply border-b-0;
+  }
+
+  /* Section label */
+  .section-label {
+    @apply text-xs font-medium uppercase tracking-widest text-gray-400 mb-2;
+  }
+
+  /* Chat bubbles */
+  .chat-user {
+    @apply ml-auto max-w-lg bg-gray-900 text-white rounded-2xl rounded-br-sm px-4 py-3 text-sm;
+  }
+  .chat-ai {
+    @apply mr-auto max-w-2xl bg-white border border-gray-200 rounded-2xl rounded-bl-sm px-4 py-3 text-sm text-gray-800;
+  }
+
+  /* Up / down colours */
+  .text-up   { color: var(--green); }
+  .text-down { color: var(--red); }
+  .text-warn { color: var(--amber); }
+}
+
+/* ── Scrollbar ─────────────────────────────────────────── */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: #f1f1f1; }
+::-webkit-scrollbar-thumb { background: #c1c1c1; border-radius: 3px; }
+
+/* ── Code / mono ─────────────────────────────────────────── */
+code, .font-mono { font-family: 'JetBrains Mono', monospace; }

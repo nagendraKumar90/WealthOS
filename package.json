@@ -1,0 +1,34 @@
+{
+  "name": "wealthos",
+  "version": "1.0.0",
+  "description": "NK-ALPHA Wealth Management System — Personal AI Wealth Manager",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --port 3000",
+    "build": "next build",
+    "start": "next start",
+    "db:init": "node scripts/init-db.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "@google/generative-ai": "^0.24.1",
+    "axios": "^1.7.2",
+    "better-sqlite3": "^9.6.0",
+    "chart.js": "^4.4.1",
+    "clsx": "^2.1.1",
+    "date-fns": "^3.6.0",
+    "next": "15.3.0",
+    "react": "19.0.0",
+    "react-chartjs-2": "^5.2.0",
+    "react-dom": "19.0.0"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.10",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "autoprefixer": "^10.4.19",
+    "postcss": "^8.4.38",
+    "tailwindcss": "^3.4.4",
+    "typescript": "^5.5.0"
+  }
+}
